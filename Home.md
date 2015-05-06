@@ -4,10 +4,12 @@ User stories are tracked in [PivotalTracker](https://www.pivotaltracker.com/proj
 
 The purpose of this wiki is to describe the development guidelines and process. It is not to describe how to use the site.
 
-[[Technology Stack]]
+## Development Orientation
 
-[[Development Process]]
+* [[Technology Stack]] - A listing of much of the technology that is being used and how to use it
+* [[Development Process]] - A brief description of how to develop the application
+* [[Test Cases and Testing]] - A description of how to run and write test cases
 
-[[Test Cases and Testing]]
+## Other
 
-[[List Access Control]]
+[[List Access Control]] - Description of how access to lists is determined
