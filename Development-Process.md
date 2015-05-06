@@ -10,7 +10,7 @@ The following is the basic workflow of developing RoadAmico.
 3. Develop the application
   * Add features incrementally.
   * Base your code off the existing code.
-  * Use Yeoman to scaffold out endpoints, routes and view, and factories.
+  * Use [Yeoman](https://github.com/camman3d/RoadAmico/wiki/Technology-Stack#yeoman) to scaffold out endpoints, routes and view, and factories.
 4. Commit your changes, describing what you did.
   * `git add .` - Tells git to use all your changes
   * `git commit -m "message goes here"` - Tells git to save the changes. Replace the message with something meaningful
